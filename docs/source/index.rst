@@ -7,8 +7,6 @@ Palindrome Splitter
    :maxdepth: 2
    :caption: Содержание:
 
-.. automodule:: palindrome
-   :members:
+.. autofunction:: palindrome.find_palindrome_splits
 
-.. automodule:: main
-   :members:
+.. autofunction:: main.show_history
